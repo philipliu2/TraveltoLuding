@@ -1,6 +1,9 @@
 # 泸定4天自驾旅行指南
 
-静态网页，计划部署至 <https://travel.hongfei.fyi>。
+静态网页，已通过 GitHub Pages 发布至 <https://travel.hongfei.fyi/>。
+
+- GitHub 仓库：<https://github.com/philipliu2/TraveltoLuding>
+- 部署状态：GitHub Actions 成功，Cloudflare DNS 已配置，强制 HTTPS 已开启
 
 ## 本地预览
 
